@@ -1,0 +1,10 @@
+{
+  "name": "Ariete Personalidades 2.5",
+  "version": "2.5",
+  "authors": [
+    "Ariete"
+  ],
+  "description": "MELEE: prioridades da 2.1, mais persecucao e menos patrulha de borda; DUELO: prioridades e movimento 2.0 intactos; troca automatica.",
+  "platform": "Python",
+  "programmingLang": "Python 3.x"
+}
