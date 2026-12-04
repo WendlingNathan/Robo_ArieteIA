@@ -1,5 +1,7 @@
 # Ariete Personalidades 2.5
 
+- Acadêmicos: Nathan Ritter Wendling, Marco Antônio Schons Santos, Eduardo Augusto Romio Nofre e Pedro Henrique Bender
+
 Bot desenvolvido em **Python** para o [Robocode Tank
 Royale](https://robocode.dev/), com estratégias adaptativas para
 partidas com múltiplos adversários (**MELEE**) e confrontos individuais
